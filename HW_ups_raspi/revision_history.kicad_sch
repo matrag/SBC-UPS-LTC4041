@@ -1,0 +1,37 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f5496a8b-533a-412d-ab14-3e16b46e42f5")
+	(paper "A4")
+	(title_block
+		(title "RasPI Supercap UPS")
+		(date "2026-09-25")
+		(rev "2")
+		(company "MR")
+	)
+	(lib_symbols)
+	(text_box "This project comes from a hobby build first born in march 2026.\nThe initial PCB assembly release is not listed and not reported in this scheme.\n\n\n- Dec 2026\n Release"
+		(exclude_from_sim no)
+		(at 16.51 21.59 0)
+		(size 104.14 113.03)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(thickness 0.3556)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "3ef3b573-3aab-4733-89be-ca60ad5815da")
+	)
+)

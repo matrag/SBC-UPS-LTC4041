@@ -1,0 +1,6 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "RPi_Hat") (type "KiCad") (uri "${KIPRJMOD}/libraries/symbols/RPi_Hat.kicad_sym") (options "") (descr ""))
+	(lib (name "EasyEDA_Lib") (type "EasyEDA (JLCEDA) Pro") (uri "${KIPRJMOD}/EasyEDA_Lib/EasyEDA_Lib.elibz") (options "") (descr ""))
+	(lib (name "RK3568") (type "KiCad") (uri "C:/Users/matti/Desktop/RK3568.kicad_sym") (options "") (descr ""))
+)
